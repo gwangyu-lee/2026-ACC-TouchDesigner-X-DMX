@@ -1,5 +1,9 @@
 # 2026-ACC-TouchDesigner-X-DMX
 
+May 23–25, 2026\
+National Asian Culture Center, Gwangju\
+Led by Gwangyu Lee
+
 ## GrandMA3
 [GrandMA3 onPC](https://www.malighting.com/downloads/products/grandma3/)    
 [ERA 600 Performance](https://www.martin.com/en/site_elements/martin-era-600-profile-user-guide)    
